@@ -1,0 +1,25 @@
+/* Small Font Awesome fallback: maps commonly-used FA icons in this project to emoji or simple glyphs.
+   This is intentionally small to avoid pulling in the full webfont and to avoid CDN blocking.
+   Add more mappings below if you see missing icons. */
+.fa, .fas, .far, .fab { font-style: normal; font-weight: normal; }
+.fa, .fas { display: inline-block; text-decoration: none; }
+/* main mappings used across dashboard_admin.php and dashboard_user.php */
+.fa-bars:before { content: "\2630"; /* ☰ */ }
+.fas.fa-times:before, .fa-times:before, .fas.fa-xmark:before { content: "✖"; }
+.fas.fa-save:before, .fa-save:before { content: "💾"; }
+.fas.fa-user-cog:before { content: "⚙️"; }
+.fas.fa-play:before { content: "▶️"; }
+.fas.fa-plus:before, .fa-plus:before { content: "+"; }
+.fas.fa-trash:before, .fa-trash:before { content: "🗑️"; }
+.fas.fa-check:before, .fa-check:before { content: "✔️"; }
+.fas.fa-check-circle:before, .fa-circle-check:before { content: "✅"; }
+.fas.fa-search:before, .fa-search:before { content: "🔍"; }
+.fas.fa-hard-hat:before { content: "⛑️"; }
+.fas.fa-user-shield:before { content: "🛡️"; }
+.fas.fa-hourglass-half:before { content: "⏳"; }
+.fas.fa-user:before, .fa-user:before { content: "👤"; }
+.fas.fa-circle:before, .fa-circle:before { content: "●"; }
+/* fallback generic: if an unknown fa-* class is used, display a simple box */
+[class^="fa-"]:before { font-family: inherit; }
+/* small helper to ensure proper spacing with existing layout */
+.fa:before, .fas:before, .far:before { margin-right: 0.35rem; }
